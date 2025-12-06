@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="task_03_graphes/task_03_graphes.vcxproj" Id="4ce11712-78df-4dbd-ad07-97c88552f19d" />
+</Solution>
